@@ -13,7 +13,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ## Download
 
-### Snapshots:
+### Snapshots
 
 Snapshots can be found from Sonatype Maven Snapshot repository:
 
