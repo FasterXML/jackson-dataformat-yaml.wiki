@@ -8,7 +8,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
-* [[2.1.x | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.1.0/]]
+* [[2.1.x | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.1.1/]]
 * [[2.0.x | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.0.5/]]
 
 ## Download
@@ -25,8 +25,8 @@ Snapshots can be found from Sonatype Maven Snapshot repository:
 
 ### Stable version: 2.1
 
-* Latest release: 2.1.0 (08-Oct-2012)
- * [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.1.0/jackson-dataformat-yaml-2.1.0.jar ]]
+* Latest release: 2.1.1 (11-Nov-2012)
+ * [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.1.1/jackson-dataformat-yaml-2.1.1.jar ]]
 
 ### Previous versions
 
