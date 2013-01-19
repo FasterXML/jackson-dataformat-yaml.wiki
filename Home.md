@@ -25,8 +25,8 @@ Snapshots can be found from Sonatype Maven Snapshot repository:
 
 ### Stable version: 2.1
 
-* Latest release: 2.1.1 (11-Nov-2012)
- * [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.1.1/jackson-dataformat-yaml-2.1.1.jar ]]
+* Latest release: 2.1.3 (19-Jan-2013)
+ * [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.1.3/jackson-dataformat-yaml-2.1.3.jar ]]
 
 ### Previous versions
 
