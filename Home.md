@@ -8,28 +8,32 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
-* [[2.2.x | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.2.0/]]
-* [[2.1.x | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.1.1/]]
-* [[2.0.x | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.0.5/]]
+* [[2.4 | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.4.0/]]
+* [[2.2 | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.2.0/]]
+* [[2.1 | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.1.1/]]
+* [[2.0 | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.0.5/]]
 
 ## Download
 
-### Snapshots
+## Artifacts
 
-Snapshots can be found from Sonatype Maven Snapshot repository:
+Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
+
+* Group id: com.fasterxml.jackson.dataformat
+* Artifact id: jackson-dataformat-yaml
+
+New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
+
+Here are quick links to the central Maven repository for manual downloading:
+
+* 2.4: [[2.4.0 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.4.0/jackson-dataformat-yaml-2.4.0.jar]] (02-Jun-2014)
+* 2.1: [[2.1.3 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.1.3/jackson-dataformat-yaml-2.1.3.jar ]] (19-Jan-2013)
+* 2.0: [[2.0.5 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.0.5/jackson-dataformat-yaml-2.0.5.jar ]] (27-Jul-2012)
+
+Snapshots are available from Sonatype Snapshot repository:
 
     <snapshotRepository>
       <id>sonatype-nexus-snapshots</id>
       <name>Sonatype Nexus Snapshots</name>
       <url>https://oss.sonatype.org/content/repositories/snapshots</url>
     </snapshotRepository>
-
-### Stable version: 2.1
-
-* Latest release: 2.1.3 (19-Jan-2013)
- * [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.1.3/jackson-dataformat-yaml-2.1.3.jar ]]
-
-### Previous versions
-
-* Latest release: 2.0.5 (27-Jul-2012)
- * [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.0.5/jackson-dataformat-yaml-2.0.5.jar ]]
