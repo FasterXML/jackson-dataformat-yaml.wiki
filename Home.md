@@ -26,7 +26,7 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
-* 2.4: [[2.4.0 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.4.0/jackson-dataformat-yaml-2.4.0.jar]] (02-Jun-2014)
+* 2.4: [[2.4.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.4.1/jackson-dataformat-yaml-2.4.1.jar]] (17-Jun-2014)
 * 2.1: [[2.1.3 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.1.3/jackson-dataformat-yaml-2.1.3.jar ]] (19-Jan-2013)
 * 2.0: [[2.0.5 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.0.5/jackson-dataformat-yaml-2.0.5.jar ]] (27-Jul-2012)
 
