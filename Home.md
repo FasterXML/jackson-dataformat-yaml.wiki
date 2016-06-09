@@ -8,6 +8,9 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
+* [[2.7 | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.7/]]
+* [[2.6 | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.6/]]
+* [[2.5 | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.5/]]
 * [[2.4 | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.4.0/]]
 * [[2.2 | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.2.3/]]
 * [[2.1 | http://FasterXML.github.com/jackson-dataformat-yaml/javadoc/2.1.1/]]
